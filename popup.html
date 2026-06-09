@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <style>
+    body {
+      width: 250px; margin: 0; padding: 14px 16px;
+      font: 13px/1.55 -apple-system, "Segoe UI", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+      color: #1c1b22; background: #fbfbfd;
+    }
+    h1 { font-size: 14px; margin: 0 0 8px; }
+    p { margin: 0 0 10px; color: #6a6780; }
+    .status { font-size: 12px; padding: 6px 8px; border-radius: 8px; margin-bottom: 10px; }
+    .ok { background: #e8f6ee; color: #1f8a4c; }
+    .warn { background: #fdeceb; color: #b3261e; }
+    button { font: inherit; width: 100%; cursor: pointer; border-radius: 8px; border: 1px solid #6c5ce7; background: #6c5ce7; color: #fff; padding: 8px; }
+    button:hover { background: #5b4bd6; }
+    .tip { font-size: 11px; color: #9b98a8; margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <h1>Claude Anywhere</h1>
+  <div class="status" id="status">確認中…</div>
+  <p>ページ上でテキストを選択 → 右クリック →「Claude」から実行。</p>
+  <button id="open">設定を開く</button>
+  <p class="tip">モデル: <span id="model">—</span></p>
+  <script src="popup.js"></script>
+</body>
+</html>

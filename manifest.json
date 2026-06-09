@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Claude Anywhere — 選択テキストをClaudeで",
+  "version": "0.1.0",
+  "description": "どんなページでも、選択したテキストを右クリックでClaudeに要約・翻訳・整形・説明させる寄生ツール。",
+  "permissions": ["contextMenus", "storage", "scripting"],
+  "host_permissions": ["https://api.anthropic.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_page": "options.html",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Claude Anywhere"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
